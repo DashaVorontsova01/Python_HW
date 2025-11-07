@@ -39,6 +39,5 @@ def test_calculator_with_delay():
         # Закрываем браузер
         driver.quit()
 
-
 if __name__ == "main":
     test_calculator_with_delay()
